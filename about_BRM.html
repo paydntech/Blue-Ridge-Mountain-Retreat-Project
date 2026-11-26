@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <title>Blue Ridge Cabin Rentals | About</title>
+        <link rel="stylesheet" href="BRM_About.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+        <meta charset="UTF-8">
+        <meta name="description" content="A Smokey Log Cabin retreat in the beautiful blue ridge mountians of Asheville, NC">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+    </head>
+    <body>
+        <header>
+            
+            <h1 class="heading-title">Blue Ridge Cabin Rentals</h1>
+            <nav class="navbar">
+                <a href="Home_BRM.html">Home</a>
+                <a href="properties_BRM.html">Properties</a>
+                <a href="guide_BRM.html">Area Guide</a>
+                <a href="about_BRM.html">About</a>
+                <a href="contact_BRM.html">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section class="hero-grid">
+                <h2 class="heading-two hero-heading">ABOUT BLUE RIDGE CABIN RENTALS</h2>
+                
+                <p class="hero-section">
+                   At Blue Ridge Cabin Rentals, our goal is simple: create places where people can slow down, reconnect, and enjoy everything the mountains have to offer. Each of our cabins is designed to feel like more than just a place to stay, combining comfort, privacy, and access to some of the most beautiful areas of North Carolina and Tennessee. We want every guest to leave with great memories, whether they spent their time hiking nearby trails, exploring local towns, relaxing by the fire, or simply enjoying the quiet. Just as important to us is giving back to the communities and landscapes that make these places special, which is why part of every stay helps support our ongoing efforts to restore and protect the areas we call home. 
+                </p>
+
+            </section>
+
+            <section class="about-us-showcase">
+                <h2 class="heading-two">OUR STORY</h2>
+
+                <div class="carousel-container">
+                    <div class="carousel-box">
+                        <h3 class="heading-three">Where it all started</h3>
+
+                        <div class="carousel-card">
+                            <img class="carousel-slide active" 
+                            src="Owners.webp" 
+                            alt="A picture of the owners">
+                            <img class="carousel-slide"
+                            src="owners2.webp" 
+                            alt="Another pic of the owners">
+
+                            <button class="carousel-button prev" type="button">&#10094;</button>
+                            <button class="carousel-button next" type="button">&#10095;</button>
+                        </div>
+
+                        <p>
+                            When I first got into the business of short-term rental, I was working my regular job as a bartender. My wife and I have both been in the restaurant industry for many years, and when the pandemic happened, we were closed up inside and both collecting unemployment. With those funds on top of the money we had saved, we purchased our Asheville Cabin with a loan from the bank and started our business. 5 years later, we now own two more and our Asheville Cabin is almost paid off. We took a risk, we knew we could've lived in the cabin and had a happy life. But it paid off for us. We are very thankful for all of you.
+                        </p>
+                    </div>
+
+                    <div class="carousel-box">
+                        <h3 class="heading-three">Growing in the Mountains</h3>
+
+                          <div class="carousel-card">
+                            <img class="carousel-slide active"
+                            src="Helene_1.jpeg" 
+                            alt="Damage of hurricane Helene in Asheville">
+                            <img class="carousel-slide"
+                            src="Helene2.webp" 
+                            alt="Damage of hurricane Helene in Asheville">
+                            <img class="carousel-slide"
+                            src="Helene_3.webp" 
+                            alt="Damage of hurricane Helene in Asheville">
+                            <img class="carousel-slide"
+                            src="Helene_4.jpg" 
+                            alt="Damage of hurricane Helene in Asheville">
+
+                            <button class="carousel-button prev" type="button">&#10094;</button>
+                            <button class="carousel-button next" type="button">&#10095;</button>
+                        </div>
+
+                        <p>
+                            As we have grown the business and gone through the years, we have learned that we need to give back. After Hurricane Helene, we experienced a lot of damage at all of our properties. We had to cut down a lot of trees. So we promise to give back to the Non-Profit we established to help our community and many others. 
+                        </p>
+                    </div>
+
+                </div>
+                
+            </section>
+
+            <section class="giving-section">
+
+                    <div class="giving-card">
+                        <h2 class="heading-two giving-heading">Giving Back</h2>
+
+                        <p>
+                            With our nonprofit, every overnight stay helps us give something back to the mountains and communities that have given so much to us. We contribute 5% of the profits from each booking toward planting trees, restoring damaged areas, and supporting projects that help protect the landscapes surrounding our properties. For us, it is more than just a donation—it is a way of showing our appreciation to the guests who have made this dream possible and helping preserve these places for the people who come after us.
+                        </p>
+
+                        <p>
+                            We know that Blue Ridge Cabin Rentals would not exist without the support of the people who choose to stay with us, explore these mountains, and become part of our story. Every reservation allows us to continue growing the business while also putting something meaningful back into the places we call home. We are incredibly thankful for that opportunity.
+                        </p>
+
+                        <p>
+                            We also hope to connect with other nonprofit organizations, local groups, and community projects that share the same goal of protecting and strengthening our mountain communities. If your organization would like to work together, please reach out. We would love to hear from you.
+                        </p>
+                    </div>
+
+                    <img src="Giving_Back_1.jpg" alt="A photo of our non-profit planting trees">
+
+            </section>
+
+        </main>
+        <footer>
+            &copy; 2026 Blue Ridge Cabin Rentals. All Rights Reserved.
+        </footer>
+        <script>
+
+            const carousels = document.querySelectorAll(".carousel-card");
+
+                carousels.forEach(function(carousel) {
+
+                    const slides = carousel.querySelectorAll(".carousel-slide");
+
+                    const nextButton = carousel.querySelector(".next");
+
+                    const prevButton = carousel.querySelector(".prev");
+
+                    let currentSlide = 0; 
+
+                    function showSlide() {
+                        slides.forEach(function(slide) {
+                            slide.classList.remove("active");
+                        });
+
+                        slides[currentSlide].classList.add("active");
+                    }
+                    nextButton.addEventListener("click", function() {
+
+                        currentSlide = currentSlide + 1;
+
+                        if (currentSlide >= slides.length) {
+                            currentSlide = 0;
+                        }
+                    
+                        showSlide();
+
+                    });
+
+                     prevButton.addEventListener("click", function() {
+
+                        currentSlide = currentSlide - 1;
+
+                        if (currentSlide < 0) {
+                            currentSlide = slides.length - 1;
+                        }
+
+                        showSlide();
+                    });
+                    
+                    setInterval(function() {
+                        currentSlide = currentSlide + 1;
+
+                        if (currentSlide >= slides.length) {
+                            currentSlide = 0;
+                        }
+
+                        showSlide();
+
+                    }, 4000);
+
+                });
+        
+        </script>
+    </body>
+</html>

@@ -1,0 +1,263 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: #f4f0e6;
+    color: #2e2b26;
+    font-family: "DM Sans", sans-serif;
+    margin: 0;
+}
+.heading-two {
+    font-size: 5rem;
+    font-family: "Cormorant Garamond", serif;
+    background:
+     linear-gradient(
+        90deg,
+        rgb(122, 38, 38) 1%,
+        rgb(182, 83, 3) 20%,
+        rgb(203, 176, 1) 40%,
+        rgb(14, 81, 1) 60%,
+        rgb(3, 3, 185) 80%,
+        rgb(2, 2, 105) 95%,
+        black 100%
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+.heading-title {
+    margin: 0;
+}
+
+
+.heading-title,
+.heading-two,
+.heading-three,
+.heading-four {
+    font-family: "Cormorant Garamond", serif;
+}
+
+
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+    background-color: rgb(1, 23, 1);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    color: #f6e9c9;
+}
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+    padding: 15px;
+}
+.navbar a {
+    color: #f4f0e6;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.navbar a:hover {
+    color: #b89b72;
+}
+
+
+
+
+.properties-showcase {
+    padding: 60px;
+}
+
+.properties-showcase > .heading-two,
+.properties-showcase > p {
+    text-align: center;
+}
+
+
+
+.properties-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    margin: 70px 0;
+}
+
+.properties-row img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.properties-info { 
+    padding: 30px;
+}
+
+.properties-info .heading-three {
+    font-size: clamp(2rem, 3vw, 3rem);
+    margin-bottom: 15px;
+}
+.properties-info p {
+    line-height: 1.7;
+}
+ .properties-info p:last-of-type {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #334b3a;
+}
+
+.contact-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 24px;
+    background-color: #334b3a;
+    color: #f4f0e6;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    transform: translateY(-3px);
+    background-color: #b89b72;
+    color: #24231f;
+}
+
+
+
+
+.property-carousel {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.property-carousel .carousel-slide {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.property-carousel .carousel-slide.active {
+    opacity: 1;
+}
+
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    border: none;
+    padding: 10px 14px;
+
+    background-color: rgba(0, 0, 0, 0.45);
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+
+
+
+
+
+.shared-amenities {
+    padding: 60px;
+    background-color: #6b5f4a;
+    color: #f4f0e6;
+    text-align: center;
+}
+.shared-amenities ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px 40px;
+
+    max-width: 900px;
+    margin: 40px auto 0;
+    padding: 0;
+
+    list-style: none;
+}
+.unique-amenities {
+    padding: 60px;
+    text-align: center;
+}
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 40px;
+}
+.amenities-location {
+    padding: 30px;
+    background-color: #e0d8c3;
+    border-radius: 14px;
+}
+.amenities-location .heading-three {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.2rem;
+
+}   
+
+
+
+
+
+footer {
+    padding: 30px;
+    background-color: rgb(1, 23, 1);
+    color: #f4f0e6;
+    text-align: center;
+}
+
+@media (max-width: 750px) {
+
+    .properties-row {
+        grid-template-columns: 1fr;
+    }
+    .shared-amenities ul {
+        grid-template-columns: 1fr;
+    }
+    .amenities-grid {
+        grid-template-columns: 1fr;
+    }
+    .heading-two {
+        font-size: 2.5rem;
+    }
+    .properties-showcase {
+        padding: 25px;
+    }
+    .properties-row {
+        gap: 12px;
+        margin: 35px 0;
+    }
+}
